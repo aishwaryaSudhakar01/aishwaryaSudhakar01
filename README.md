@@ -1,36 +1,39 @@
 # Hey, I'm Aishwarya 👋
 
-**Operations Analyst · Internal Tools Builder · Analytics-first**
+**Product Operations · Process Automation · Analytics-first**
 
-I sit where data meets operations. I own both the analysis and the systems
-that come out of it: routing and network planning, geospatial work, and
-AI-augmented tools that teams actually use to make decisions.
+I build the operational backbone behind products: the processes, internal
+tools, and decision-support analytics that let teams move faster. I own work
+end-to-end, from defining the process to shipping the tool that runs it.
 
 ## 🚀 What I Do
 
-* **Analytics & Network Planning** → routing, geospatial analysis, decision frameworks
-* **Process Automation** → internal tooling that replaces manual, repeated work
-* **AI-Augmented Building** → shipping tools fast with Claude, Lovable, and Stitch
+* **Product & Process Operations** → designing operational processes from scratch, SOPs, sales enablement, GTM ops
+* **Process Automation** → self-service tools that cut cycle time and replace manual work
+* **Decision-Support Analytics** → SQL, Python, and Power BI turned into things teams actually decide with
 
-## 🛠 Experience
+## 🏆 Selected Impact
 
-* **Uber** (Bengaluru) — analytics & network planning, automation & internal tools across ETS, Shuttle for Business, and Shuttle
-* **Ernst & Young** (New Delhi / Chennai)
-* **Convin.ai**
+* Designed a sales-enablement process from the ground up, cutting turnaround **5 days → 2.5**
+* Built an automated self-service intake tool (Lovable), saving **~5 hrs/week**
+* Consolidated 3 data sources into one platform, cutting prep time **24 hrs → 3** per request
+* Authored an SOP + automation that raised validation throughput **~43%**
+* As the sole technical analyst at Convin.ai, automated reporting and cut manual effort **50%**
 
-## 🎓 Next
+## 🛠 Tech Stack
 
-Heading into a Business Analytics master's, Fall 2026.
-
-## 🧰 Tech Stack
-
+[![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)]()
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)]()
 [![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)]()
 [![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)]()
-[![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat&logo=qgis&logoColor=white)]()
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)]()
+[![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)]()
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)]()
-[![Claude](https://img.shields.io/badge/Claude-191919?style=flat&logo=anthropic&logoColor=white)]()
+[![Lovable](https://img.shields.io/badge/Lovable-FF6F61?style=flat&logoColor=white)]()
+[![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)]()
+
+## 🎓 Next
+
+Incoming MSc Business Analytics, UCLA (Fall 2026).
 
 ## 📫 Connect
 
