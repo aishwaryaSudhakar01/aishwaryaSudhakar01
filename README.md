@@ -31,9 +31,9 @@ end-to-end, from defining the process to shipping the tool that runs it.
 [![Lovable](https://img.shields.io/badge/Lovable-FF6F61?style=flat&logoColor=white)]()
 [![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)]()
 
-## 🎓 Next
+## 🎓 Presently
 
-Incoming MSc Business Analytics, UCLA (Fall 2026).
+MSc Business Analytics, UCLA
 
 ## 📫 Connect
 
